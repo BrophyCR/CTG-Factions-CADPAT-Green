@@ -1,0 +1,31 @@
+GameProject {
+ ID "CTG_Factions"
+ GUID "A0A2328730495772"
+ TITLE "CTG Factions"
+ Dependencies {
+  "58D0FB3206B6F859"
+  "595F2BF2F44836FB"
+  "1337C0DE5DABBEEF"
+  "BADC0DEDABBEDA5E"
+  "62E76AB6CC8DFD39"
+  "D71456F1A4DA54A6"
+  "6AA0BCDF0F8993F6"
+  "6AD4F0AC7F9235FA"
+  "6A9D6B8C6A185D5E"
+  "6ACD37795C231521"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig HEADLESS {
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+ }
+}

@@ -1,0 +1,66 @@
+SCR_ChimeraCharacter : "{B889387E9A33D667}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/RHS_USAF_Army/Character_RHS_USA_BaseLoadout.et" {
+ ID "B39351047F2ACB66"
+ components {
+  SCR_CharacterFactionAffiliationComponent "{6063106E37B90E37}" {
+   "faction affiliation" "CTG"
+  }
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "CTG Soldier"
+    Icon "{AE53796BC5D21A08}UI/Textures/Editor/EditableEntities/Characters/EditableEntity_Character_Rifleman.edds"
+    m_sFaction "CTG"
+    m_aAuthoredLabels {
+     GROUPSIZE_SMALL ENTITYTYPE_CHARACTER FACTION_CTG
+    }
+   }
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{6C2ABB9A8542C085}Prefabs/Characters/HeadGear/CTG/Helmet_CTG_ECH_LC_Green_CADPAT.et"
+    }
+    LoadoutSlotInfo Jacket {
+     Prefab "{02ADA7BE2B5ED2B6}Prefabs/Characters/Uniforms/CTG/CTG_crye_shirt_CADPAT_Patched.et"
+    }
+    LoadoutSlotInfo Pants {
+     Prefab "{FCB6C6A4B4058B0B}Prefabs/Characters/Uniforms/Crye_Pants/crye_pants_CADPAT.et"
+    }
+    LoadoutSlotInfo ArmoredVest {
+     Prefab "{104F95F6DFD78272}Prefabs/Characters/Vests/Vest_AVS/Vest_AVS_6x9_Green.et"
+    }
+    LoadoutSlotInfo Vest {
+     Prefab "{9BB1F5C1FBD11BB7}Prefabs/Characters/Vests/Vest_AVS/Variants/Vest_AVS_okinawa_Coy_6x9_3.et"
+    }
+    LoadoutSlotInfo HandWear {
+     Prefab "{1F003182AAB39859}Prefabs/Characters/Handwear/Gloves_MechanixMpact/Gloves_mpack_Green.et"
+    }
+    SCR_FeetLoadoutSlotInfo Boots {
+     Prefab "{21B331B5FA807997}Prefabs/Characters/Footwear/Boots_Rocky_SV2/Footwear_Rocky_SV2.et"
+    }
+    LoadoutSlotInfo Back {
+     Prefab "{1A0B58CEDACA73CA}Prefabs/Items/Equipment/Backpacks/FILBE_Backpack_Heavy_Olive.et"
+    }
+    LoadoutSlotInfo Eyes {
+     Prefab ""
+    }
+    LoadoutSlotInfo EyeWear {
+     Prefab ""
+    }
+   }
+  }
+  SCR_CharacterInventoryStorageComponent "{520EA1D2DB118DAC}" {
+   components {
+    SCR_EquipmentStorageComponent "{56B49DA9722B635D}" {
+     InitialStorageSlots {
+      SCR_EquipmentStorageSlot WristwatchSlot {
+       Prefab "{57C7E2D1FB25A85E}Prefabs/Items/Equipment/Watches/Watch_GarminTactixBravo_green.et"
+      }
+      SCR_EquipmentStorageSlot BinocularSlot {
+       Prefab "{F96BBA7B329ADC1A}Prefabs/Items/Equipment/Binoculars/Rangefinder_Vector21_t.et"
+      }
+     }
+    }
+   }
+  }
+ }
+}

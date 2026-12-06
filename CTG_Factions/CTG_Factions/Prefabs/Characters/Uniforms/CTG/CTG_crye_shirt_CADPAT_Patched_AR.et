@@ -1,0 +1,12 @@
+GameEntity : "{02ADA7BE2B5ED2B6}Prefabs/Characters/Uniforms/CTG/CTG_crye_shirt_CADPAT_Patched.et" {
+ ID "7F0976DD683955FD"
+ components {
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   Slots {
+    RHS_LoadoutSlotInfo SleeveRightUpperVelcro {
+     Prefab "{30B032DF847A39F1}Prefabs/Items/Equipment/Patches/CTG/CTG_Patch_Role_AR.et"
+    }
+   }
+  }
+ }
+}

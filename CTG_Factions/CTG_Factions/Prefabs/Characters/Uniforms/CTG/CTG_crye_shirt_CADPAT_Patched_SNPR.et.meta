@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{6C803E6E6909B0E4}Prefabs/Characters/Uniforms/CTG/CTG_crye_shirt_CADPAT_Patched_SNPR.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

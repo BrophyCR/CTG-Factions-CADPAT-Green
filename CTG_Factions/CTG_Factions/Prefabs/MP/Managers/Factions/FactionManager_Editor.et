@@ -1,0 +1,8 @@
+SCR_FactionManager : "{A242612865F2A48E}Prefabs/MP/Managers/Factions/FactionManager_Base.et" {
+ ID "56B2B4776E6E4499"
+ Factions {
+  SCR_Faction "{401C855D95967D4F}" : "{3F2CDA21A2A9536E}Configs/Factions/CTG.conf" {
+   m_bIsPlayable 1
+  }
+ }
+}

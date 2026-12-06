@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{50CF0C6BF1AD20C3}Prefabs/Characters/HeadGear/CTG/Helmet_CTG_OPSCORE_SF_BLK_Peltor_PVS31.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{6C2ABB9A8542C085}Prefabs/Characters/HeadGear/CTG/Helmet_CTG_ECH_LC_Green_CADPAT.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

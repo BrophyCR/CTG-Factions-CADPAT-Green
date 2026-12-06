@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{591A9C790DACF2C4}Configs/EntityCatalogs/CTG/CTG_InventoryItems_EntityCatalog.conf"
+ Configurations {
+  CONFResourceClass PC {
+  }
+  CONFResourceClass XBOX_ONE : PC {
+  }
+  CONFResourceClass XBOX_SERIES : PC {
+  }
+  CONFResourceClass PS4 : PC {
+  }
+  CONFResourceClass PS5 : PC {
+  }
+  CONFResourceClass HEADLESS : PC {
+  }
+ }
+}
