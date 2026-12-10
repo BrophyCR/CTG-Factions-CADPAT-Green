@@ -32,31 +32,31 @@ SCR_ChimeraCharacter : "{A931B2E2830FF522}Prefabs/Characters/CTG/Character_CTG_B
     ItemsInitConfigurationItem "{633EA47EBB3C186F}" {
      TargetStorage "Vest/Vest_AVS_okinawa_Coy_6x9_3.et/nerd2/Pouch_FILBE_doubleM4_1.et"
      PrefabsToSpawn {
-      "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et"
+      "{77931A76049826D6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855A1.et" "{77931A76049826D6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855A1.et"
      }
     }
     ItemsInitConfigurationItem "{1BF756FAF71862FA}" {
      TargetStorage "Vest/Vest_AVS_okinawa_Coy_6x9_3.et/flex/Pouch_FILBE_doubleM4_2.et"
      PrefabsToSpawn {
-      "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et"
+      "{77931A76049826D6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855A1.et" "{77931A76049826D6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855A1.et"
      }
     }
     ItemsInitConfigurationItem "{0BC8050CD1103370}" {
      TargetStorage "Vest/Vest_AVS_okinawa_Coy_6x9_3.et/filbe3/Pouch_FILBE_doubleM4_3.et"
      PrefabsToSpawn {
-      "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et"
+      "{77931A76049826D6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855A1.et" "{77931A76049826D6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855A1.et"
      }
     }
     ItemsInitConfigurationItem "{4514BF80729E545A}" {
      TargetStorage "Vest/Vest_AVS_okinawa_Coy_6x9_3.et/tako/Pouch_FILBE_doubleM4_2.et"
      PrefabsToSpawn {
-      "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et"
+      "{77931A76049826D6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855A1.et" "{77931A76049826D6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855A1.et"
      }
     }
     ItemsInitConfigurationItem "{955ECA93DE99757B}" {
      TargetStorage "Vest/Vest_AVS_okinawa_Coy_6x9_3.et/filbe2/Pouch_FILBE_doubleM4_3.et"
      PrefabsToSpawn {
-      "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et"
+      "{77931A76049826D6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855A1.et" "{77931A76049826D6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855A1.et"
      }
     }
     ItemsInitConfigurationItem "{606A33EAAF3EA660}" {
@@ -104,7 +104,7 @@ SCR_ChimeraCharacter : "{A931B2E2830FF522}Prefabs/Characters/CTG/Character_CTG_B
     ItemsInitConfigurationItem "{37D342AED1333564}" {
      TargetStorage "Back/FILBE_Backpack_Heavy_Olive.et"
      PrefabsToSpawn {
-      "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{19A545D226CCB9AF}Prefabs/Weapons/Attachments/Optics/RES_XM2010_Scope/RES_XM2010_Scope.et" "{364C0C26A3BBB228}Prefabs/Weapons/Attachments/Muzzle/RES_XM2010_Suppressor/RES_XM2010_Suppressor.et" "{54318E98BC91C39E}Prefabs/Items/Equipment/Canteens/Canteen.et" "{13772C903CB5E4F7}Prefabs/Items/Equipment/Maps/Map_Paper_01/PaperMap_01_folded.et" "{6E35D94130954509}Prefabs/Items/Equipment/Accessories/ETool_ALICE/ETool_ALICE_FreeRoamBuilding_Gadget.et" "{33B2DFDCD0EBA3DB}Prefabs/Items/Equipment/Kits/RepairKit_01/RepairKit_01_wrench.et" "{F20D1122BC5CD9F2}Prefabs/Weapons/Magazines/glock_magazine/Magazine_9x19_Glock_17rnd.et" "{F20D1122BC5CD9F2}Prefabs/Weapons/Magazines/glock_magazine/Magazine_9x19_Glock_17rnd.et" "{F20D1122BC5CD9F2}Prefabs/Weapons/Magazines/glock_magazine/Magazine_9x19_Glock_17rnd.et" "{D41D22DD1B8E921E}Prefabs/Weapons/Grenades/M18/Smoke_M18_Green.et" "{3343A055A83CB30D}Prefabs/Weapons/Grenades/M18/Smoke_M18_Red.et" "{14C1A0F061D9DDEE}Prefabs/Weapons/Grenades/M18/Smoke_M18_Violet.et"
+      "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{19A545D226CCB9AF}Prefabs/Weapons/Attachments/Optics/RES_XM2010_Scope/RES_XM2010_Scope.et" "{364C0C26A3BBB228}Prefabs/Weapons/Attachments/Muzzle/RES_XM2010_Suppressor/RES_XM2010_Suppressor.et" "{54318E98BC91C39E}Prefabs/Items/Equipment/Canteens/Canteen.et" "{13772C903CB5E4F7}Prefabs/Items/Equipment/Maps/Map_Paper_01/PaperMap_01_folded.et" "{6E35D94130954509}Prefabs/Items/Equipment/Accessories/ETool_ALICE/ETool_ALICE_FreeRoamBuilding_Gadget.et" "{33B2DFDCD0EBA3DB}Prefabs/Items/Equipment/Kits/RepairKit_01/RepairKit_01_wrench.et" "{F20D1122BC5CD9F2}Prefabs/Weapons/Magazines/glock_magazine/Magazine_9x19_Glock_17rnd.et" "{F20D1122BC5CD9F2}Prefabs/Weapons/Magazines/glock_magazine/Magazine_9x19_Glock_17rnd.et" "{F20D1122BC5CD9F2}Prefabs/Weapons/Magazines/glock_magazine/Magazine_9x19_Glock_17rnd.et" "{D41D22DD1B8E921E}Prefabs/Weapons/Grenades/M18/Smoke_M18_Green.et" "{3343A055A83CB30D}Prefabs/Weapons/Grenades/M18/Smoke_M18_Red.et" "{14C1A0F061D9DDEE}Prefabs/Weapons/Grenades/M18/Smoke_M18_Violet.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et" "{FC9FD294EE811FF0}Prefabs/Weapons/Magazines/RES_XM2010/RES_XM2010_Magazine_5rnd_AP.et"
      }
     }
    }
