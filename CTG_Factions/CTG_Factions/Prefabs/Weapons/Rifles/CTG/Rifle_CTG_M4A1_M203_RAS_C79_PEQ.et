@@ -1,0 +1,14 @@
+GenericEntity : "{251867FE9963CB67}Prefabs/Weapons/Rifles/M4A1/Rifle_M4A1_M203_RAS_TA31RCO_PEQ.et" {
+ ID "37946E526E44BD13"
+ components {
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    AttachmentSlotComponent "{5E0EEDB0BD59EE7D}" {
+     AttachmentSlot RHS_SlidingInventoryStorageSlot Optics {
+      Prefab "{D0E5099C896150BC}Prefabs/Weapons/Attachments/Optics/Optic_Elcan_C79/Pronto_Optic_Elcan_C79_BLK.et"
+     }
+    }
+   }
+  }
+ }
+}

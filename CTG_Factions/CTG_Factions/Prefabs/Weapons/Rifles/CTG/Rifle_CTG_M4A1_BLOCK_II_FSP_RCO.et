@@ -5,7 +5,7 @@ GenericEntity : "{C79925F5C56369CF}Prefabs/Weapons/Rifles/M4A1/Rifle_M4A1_BLOCK_
    components {
     AttachmentSlotComponent "{5E0EEDB0BD59EE7D}" {
      AttachmentSlot RHS_SlidingInventoryStorageSlot Optics {
-      Prefab "{30B41A4172CBD098}Prefabs/Weapons/Attachments/Optics/ta31rco/Optic_TA31RCO_ARD_army.et"
+      Prefab "{D0E5099C896150BC}Prefabs/Weapons/Attachments/Optics/Optic_Elcan_C79/Pronto_Optic_Elcan_C79_BLK.et"
      }
     }
     AttachmentSlotComponent "{629ADD528EE856C1}" {

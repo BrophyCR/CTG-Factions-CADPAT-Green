@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{8E9176EC764EECD6}Prefabs/Weapons/MachineGuns/CTG/LMG_CTG_minimi_black_C79.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}
