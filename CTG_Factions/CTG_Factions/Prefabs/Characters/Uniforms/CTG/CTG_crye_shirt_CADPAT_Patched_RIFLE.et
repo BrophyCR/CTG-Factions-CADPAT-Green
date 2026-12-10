@@ -3,7 +3,7 @@ GameEntity : "{02ADA7BE2B5ED2B6}Prefabs/Characters/Uniforms/CTG/CTG_crye_shirt_C
  components {
   BaseLoadoutClothComponent "{5104869D194C627A}" {
    Slots {
-    RHS_LoadoutSlotInfo SleeveRightUpperVelcro {
+    RHS_LoadoutSlotInfo SleeveRightVelcro {
      Prefab "{BB3EA55B4699D6F5}Prefabs/Items/Equipment/Patches/CTG/CTG_Patch_Role_RIFLE.et"
     }
    }
