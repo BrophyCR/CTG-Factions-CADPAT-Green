@@ -1,0 +1,31 @@
+GenericEntity : "{5E3606C2EE668D0F}Prefabs/Vehicles/Wheeled/M923A1/VehParts/M923A1_combox_MERDC.et" {
+ ID "5206D4E7EFE2C051"
+ components {
+  CTG_MobileAssemblyComponent "{AC7B48AF45476D37}" {
+  }
+  ActionsManagerComponent "{5DE2DEF025C6CAA0}" {
+   additionalActions {
+    CTG_DeployMobileSpawnUserAction "{15D1974EBB15D12F}" {
+     ParentContextList {
+      "trunk"
+     }
+     UIInfo UIInfo "{BB3D3E09D4E24AA1}" {
+      Name "Deploy spawn point"
+     }
+     VisibilityRange 3
+     Duration 10
+    }
+    CTG_PackMobileSpawnUserAction "{F7F3BC669418C25E}" {
+     ParentContextList {
+      "trunk"
+     }
+     UIInfo UIInfo "{67C0B87691E95237}" {
+      Name "Pack up spawn point"
+     }
+     VisibilityRange 3
+     Duration 5
+    }
+   }
+  }
+ }
+}
