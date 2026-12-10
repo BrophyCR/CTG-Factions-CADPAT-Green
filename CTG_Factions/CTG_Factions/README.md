@@ -1,9 +1,15 @@
-# CTG Factions v1.11 – Canuck Tactical Group
+# CTG Factions v1.12 – Canuck Tactical Group
 
 Adds the playable faction **Canuck Tactical Group** (key `CTG`) with eight player roles, listed in deploy order: **CTG Sniper, CTG Anti-Tank, CTG Rifleman, CTG Automatic Rifleman, CTG Breacher, CTG Grenadier, CTG Engineer and CTG Combat Medic**. The **CTG Saved Kit** entry comes last. All eight roles are armed. (Pilot and Crewman were removed in v1.10.) The 11 call signs now carry a role prefix, such as **[INF] C/S CANUCK 1**.
 Nothing from the base game or RHS is edited: every CTG item is a child prefab, and the manager and core files are add-only overrides.
 
 This zip is a **complete standalone replacement** for v1.9 (and every older version) (addon GUID `A0A2328730495772` is unchanged). It is not an update patch. Back up your old project folder before you swap it in. Nothing has been published to the Workshop.
+
+## What's new in v1.12
+- **Matches CTG Factions Arid:** REC PC Gen III OD armour vest on all roles; right-sleeve patches swapped (CTG group patch upper, role patch lower); mobile spawns (CTG M934A1 command trucks, standard and MERDC, and deployable AN/PRC-77 (CTG)).
+- **Both mods:** black C79 Elcan replaces the ACOG on every role and is added to the AR; every AVS mag pouch on every role filled with 2× 5.56 PMAG; every role carries the AN/PRC-152A (OLD) in the shirt. New dependencies: Pronto Hub `631A9C6C92283C44`, Prontos Attachments `64656BF043969017`.
+- Credit: the mobile spawn code is adapted from CPO Factions by JDripstein, under the Arma Public License (APL).
+- Details: `CHANGELOG_v1_12.md`. Tests: `TEST_CHECKLIST_v1_12.md`.
 
 ## What's new in v1.11
 - **US-side content under the CTG chip.** `scripts/Game/CTG/CTG_FrontlineLabelAlias.c` aliases FACTION_US / FACTION_RHS_USAF / FACTION_CPO_US to `FACTION_CTG`, for the GM chip and for Frontline/COE2 build placement. US side only.

@@ -1,4 +1,4 @@
-# CTG Factions v1.11: Workshop upload (Colin publishes this himself)
+# CTG Factions v1.12: Workshop upload (Colin publishes this himself)
 
 Nothing has been uploaded. Use these steps to publish from your own Workbench. This zip is also a complete standalone hand-off (extract, reimport, test) for a friend.
 
@@ -16,7 +16,7 @@ Nothing has been uploaded. Use these steps to publish from your own Workbench. T
 | RESURRECT XM2010 Sniper Rifle (ROGUE_D3viL_) | `6A9D6B8C6A185D5E` | 0.0.9 or newer |
 | FN MINIMI Para 5.56 (Murevle) | `6ACD37795C231521` | 1.0.3 or newer |
 
-Before you publish, update all ten to their current Workshop versions in the Workbench launcher. The publish dialog pins those versions. CTG Patches must be **v1.6 or newer**. It supplies all eight IR-green role patches (including AT and BCHR), the jump wings and the Brutal AI patch.
+Before you publish, update all twelve to their current Workshop versions in the Workbench launcher. The publish dialog pins those versions. CTG Patches must be **v1.6 or newer**. It supplies all eight IR-green role patches (including AT and BCHR), the jump wings and the Brutal AI patch.
 
 Do not drop any of the four RHS packs. The kit prefabs need Status Quo and Extra Camo directly. Content Pack 01 and 02 are not referenced by GUID in this addon's prefabs, but Status Quo and the USMC / ION catalogs require the Content Packs.
 
@@ -66,3 +66,8 @@ See README.md for the full issues list and test steps.
 ## v1.11 additions
 - Changelog line: v1.11: US-side content (vanilla US, RHS US) now shows under the CTG GM chip and in Frontline/COE2 building. Adds a placeable "CTG Spawn Point" in Game Master. Dependencies and GUIDs unchanged.
 - Before publishing, run `TEST_CHECKLIST_v1_11.md` and compile scripts (the new label-alias script has not been Workbench-compiled yet).
+
+## v1.12 additions
+- New dependencies (both were missing): **Pronto Hub `631A9C6C92283C44`** and **Prontos Attachments `64656BF043969017`**. The addon now has 12 dependencies. Add both to the CAN1/CAN2 server mod lists if they are not already there, or the C79 will not load.
+- Changelog line: v1.12: matches CTG Factions Arid: REC PC Gen III OD armour vest, right-sleeve patches swapped (group patch upper, role patch lower), mobile spawns (CTG M934A1 command trucks and deployable AN/PRC-77). Both mods: black C79 Elcan replaces the ACOG on every role, and goes on the AR; every vest mag pouch filled with 5.56 PMAGs; every role carries the AN/PRC-152A in the shirt. New dependencies: Pronto Hub, Prontos Attachments. Mobile spawn code adapted from CPO Factions by JDripstein (APL).
+- Before publishing, compile scripts (`CTG_MobileAssembly.c` is new in Green) and run `TEST_CHECKLIST_v1_12.md`.
