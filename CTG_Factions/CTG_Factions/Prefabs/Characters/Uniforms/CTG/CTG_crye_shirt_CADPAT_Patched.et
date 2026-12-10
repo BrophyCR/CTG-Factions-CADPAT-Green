@@ -10,10 +10,10 @@ GameEntity : "{806C7D10713DAB16}Prefabs/Characters/Uniforms/Crye_Shirt/crye_shir
      Prefab "{D7A41207D1ECA4C5}Prefabs/Items/Equipment/Patches/CTG/CTG_Patch_Jump_Wings_CADPAT.et"
     }
     RHS_LoadoutSlotInfo SleeveRightUpperVelcro {
-     Prefab "{BB3EA55B4699D6F5}Prefabs/Items/Equipment/Patches/CTG/CTG_Patch_Role_RIFLE.et"
+     Prefab "{665FE187FE6819D6}Prefabs/Items/Equipment/Patches/CTG/CTG_Patch_Rect_NoMercy.et"
     }
     RHS_LoadoutSlotInfo SleeveRightVelcro {
-     Prefab "{665FE187FE6819D6}Prefabs/Items/Equipment/Patches/CTG/CTG_Patch_Rect_NoMercy.et"
+     Prefab "{BB3EA55B4699D6F5}Prefabs/Items/Equipment/Patches/CTG/CTG_Patch_Role_RIFLE.et"
     }
    }
   }
