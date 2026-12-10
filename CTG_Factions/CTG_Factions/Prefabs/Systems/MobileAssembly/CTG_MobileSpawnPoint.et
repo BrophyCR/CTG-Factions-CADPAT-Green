@@ -1,0 +1,12 @@
+CTG_MobileSpawnPoint {
+ ID "A003F2133C3AB0C8"
+ components {
+  RplComponent "{3BAB706D0153E676}" {
+   Streamable Disabled
+  }
+ }
+ m_sFaction "CTG"
+ m_Info SCR_UIInfo "{3742D884CFE689B7}" {
+  Name "M934A1 Command Truck (CTG)"
+ }
+}
